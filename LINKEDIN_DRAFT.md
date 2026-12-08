@@ -2,7 +2,7 @@
 
 ## Featured-section project description
 
-**Northstar - AI Architecture Modernisation Copilot**
+**Northstar  |  AI Architecture Modernisation Copilot**
 
 I built a portfolio demo exploring how evidence-grounded AI can help financial-services architecture teams assess legacy platforms and plan modernisation. The fictional Orion lending CRM scenario demonstrates source-linked assessment, target-state options, phased migration, and human approval boundaries. It also includes a product brief, resource plan, and evaluation approach for a controlled pilot. All sample data is synthetic; the current UI uses deterministic demo fixtures and does not call an LLM.
 
