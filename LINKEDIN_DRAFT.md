@@ -18,7 +18,7 @@ The scenario and data are synthetic. The UI currently uses deterministic fixture
 
 I'd welcome perspectives from architecture, transformation, and AI governance practitioners: which assessment task would you pilot first?
 
-**Demo and project:** [add GitHub repository URL]
+**Demo and project:** https://github.com/xplore/northstar-ai-architecture-copilot
 
 ## Suggested skills / topics
 
