@@ -4,6 +4,8 @@ Northstar is a portfolio demo for exploring how evidence-grounded AI can support
 
 **Scenario:** a fictional commercial bank is modernising its Orion lending CRM. The demo brings together a synthetic evidence library, current-state assessment, target architecture, phased roadmap, and governance view. It is designed to support architects and delivery leaders; it does not make or approve architecture decisions.
 
+**Live demo:** https://xplore.github.io/northstar-ai-architecture-copilot/
+
 ## Run the demo
 
 Open `index.html` in a modern browser. The prototype is static and has no build step, account setup, or external service dependency. The controls let you navigate the workbench, inspect source records, explore architecture and roadmap views, and try a few sample copilot questions.
