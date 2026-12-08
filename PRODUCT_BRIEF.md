@@ -45,11 +45,11 @@ These are proposed pilot objectives to validate in discovery, not results or pro
 
 | Measure | Proposed target | How to measure |
 | --- | --- | --- |
-| Time to first reviewable assessment | �30% improvement vs. baseline | Timed matched tasks: current workflow vs. assisted workflow |
-| Claim citation precision | �90%; 100% on high-impact claims | Expert sample review against cited source passages |
-| Correct abstention / clarification | �90% on missing, conflicting, or stale evidence cases | Curated challenge set with expected behavior |
+| Time to first reviewable assessment | at least 30% improvement vs. baseline | Timed matched tasks: current workflow vs. assisted workflow |
+| Claim citation precision | at least 90%; 100% on high-impact claims | Expert sample review against cited source passages |
+| Correct abstention / clarification | at least 90% on missing, conflicting, or stale evidence cases | Curated challenge set with expected behavior |
 | Critical unsupported recommendations | 0 in pilot evaluation | Adversarial review by architecture and risk SMEs |
-| Practitioner usefulness | �4/5 average and 4/5 pilot architects | Short post-task rating plus interview |
+| Practitioner usefulness | at least 4/5 average and 4/5 pilot architects | Short post-task rating plus interview |
 | Decision ownership | 100% of recommendations have human owner / approval state | Workflow and audit-log review |
 
 Targets are hypotheses. Confirm thresholds, sampling, baseline, and acceptable risk with the sponsor and control owners before a live pilot.
@@ -73,7 +73,7 @@ Targets are hypotheses. Confirm thresholds, sampling, baseline, and acceptable r
 
 ## Proposed technical shape
 
-`Approved source systems  ingestion / classification  access-aware parsing and chunking  hybrid retrieval  model orchestration with structured outputs  citation and policy validation  architect review UI  export / audit store`
+`Approved source systems  ->  ingestion / classification  ->  access-aware parsing and chunking  ->  hybrid retrieval  ->  model orchestration with structured outputs  ->  citation and policy validation  ->  architect review UI  ->  export / audit store`
 
 Keep the model behind a replaceable service boundary. Use retrieval filters that enforce document permissions before context reaches the model. Apply prompt-injection handling to source content, output schema validation, citation existence checks, sensitive-data controls, and logging that avoids storing unnecessary document text.
 
