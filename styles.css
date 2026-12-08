@@ -14,3 +14,21 @@
 @media(max-width:680px){.sidebar{position:fixed;left:-248px;top:0;bottom:0;min-height:100vh;width:235px;transition:left .22s;box-shadow:8px 0 24px #06141d25}.sidebar.open{left:0}.topbar{height:53px;padding:0 15px;gap:9px}.mobile-menu{display:block;color:#44545d;font-size:17px;cursor:pointer;padding:5px}.breadcrumb{font-size:10px;gap:6px}.demo-label{padding:6px 8px;font-size:8px}.top-avatar{width:27px;height:27px;margin-left:1px}.content-area{padding:21px 14px 18px}.page-heading h1{font-size:23px}.page-heading p{font-size:11px}.section-title-row{align-items:flex-start}.quiet-action{font-size:9px}.assessment-copy{font-size:11px;margin:16px 0}.signal-table{min-width:550px}.signal-table th{font-size:8px}.signal-table td{font-size:9px}.hypothesis-note{align-items:flex-start;flex-wrap:wrap;padding:11px 11px 11px 14px}.hypothesis-note strong{padding-top:2px}.hypothesis-note p{flex:1 1 100%;padding-left:0}.note-divider{height:18px}.sequence-grid{grid-template-columns:1fr;gap:7px}.phase-arrow{display:none}.phase-card{min-height:62px}.timeline-track{margin-top:6px}.page-footnote{flex-wrap:wrap;gap:7px;font-size:8px}.page-footnote span+span{padding-left:8px}.page-footnote button{width:100%;margin:3px 0 0;text-align:left}.evidence-toolbar{flex-wrap:wrap}.search-box{flex:1 1 100%;max-width:none}.evidence-toolbar select{flex:1}.result-count{margin-left:auto}.evidence-layout{grid-template-columns:1fr}.source-detail{min-height:240px}.architecture-intro{display:block}.confidence-block{margin-top:13px;padding:10px 0 0;border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;align-items:center}.confidence-block strong{grid-column:2;grid-row:1/3;margin:0}.architecture-canvas{overflow-x:auto;padding:12px;}.layer-row,.connector-row{min-width:710px;grid-template-columns:100px repeat(3,minmax(0,1fr))}.detail-strip{grid-template-columns:1fr;gap:6px}.detail-strip button{text-align:left}.decision-row{align-items:flex-start;gap:9px}.decision-row p{max-width:240px}.roadmap-callout{align-items:flex-start}.callout-tag{display:none}.roadmap-phase{grid-template-columns:39px 1fr;gap:5px}.roadmap-content h2{font-size:12px}.roadmap-content>p{font-size:9px}.deliverable-row,.gate-row{flex-direction:column;gap:3px}.objective-banner{grid-template-columns:1fr;gap:10px}.objective-banner h2{font-size:14px}.objective-item{grid-template-columns:24px 1fr;gap:8px;padding:12px}.target-tag{grid-column:2}.evaluation-grid{grid-template-columns:1fr}.governance-aside{grid-template-columns:1fr}.page-footnote span+span{border-left:0}.copilot-panel{padding:16px 13px 11px}.prompt-list{gap:5px}.prompt-chip{font-size:8px}.fixture-label{font-size:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+/* Robust icon treatment using inline SVG and plain ASCII labels. */
+.nav-icon svg,.mini-icon svg,.bubble-icon svg,.phase-icon svg,.send-button svg{display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav-icon svg{width:19px;height:19px}
+.mini-icon svg{width:15px;height:15px}
+.bubble-icon svg{width:15px;height:15px}
+.phase-icon svg{width:17px;height:17px}
+.send-button svg{width:15px;height:15px;margin:auto}
+.send-button span{display:none}
+.signal-mark.ok{font-size:6px}
+.node-icon{width:27px;font-size:7px;letter-spacing:-.04em}
+.record-icon{font-size:6px;letter-spacing:-.04em;font-weight:700}
+.detail-mark{font-size:8px;font-weight:700}
+.search-box span{font-size:8px;font-weight:700;letter-spacing:.05em}
+.phase-arrow{position:relative;width:23px;height:12px;margin:auto}
+.phase-arrow:before{content:'';position:absolute;left:2px;right:3px;top:5px;border-top:1.5px solid var(--teal)}
+.phase-arrow:after{content:'';position:absolute;right:3px;top:2px;width:6px;height:6px;border-top:1.5px solid var(--teal);border-right:1.5px solid var(--teal);transform:rotate(45deg)}
+.chevron{font-size:15px!important;line-height:10px}
+
